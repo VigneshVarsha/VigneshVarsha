@@ -193,14 +193,6 @@ Production & Deployment
   <img src="https://streak-stats.demolab.com?user=VigneshVarsha&theme=chartreuse-dark&hide_border=false" alt="Vignesh Varsha's GitHub Streak" />
 </p>
 
-## 📈 GitHub Activity
-
-<p align="center">
-  <a href="https://github.com/VigneshVarsha">
-    <img src="https://ghchart.rshah.org/VigneshVarsha" alt="Vignesh Varsha's GitHub contribution activity" />
-  </a>
-</p>
-
 ## 🐍 Contribution Graph
 
 <p align="center">
